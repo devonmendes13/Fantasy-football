@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Playoff Fantasy Football</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="app">
+  <h1>🏈 Playoff Fantasy Football</h1>
+
+  <section id="league">
+    <h2>League Setup</h2>
+    <input id="leagueName" placeholder="League name"/>
+    <input id="username" placeholder="Your name"/>
+    <button onclick="createLeague()">Create / Join League</button>
+  </section>
+
+  <section id="draft" class="hidden">
+    <h2>Draft Room</h2>
+    <p>
+      Roster: 2 QB · 4 RB · 4 WR · 2 TE · DEF · K<br>
+      Max 2 players per NFL team
+    </p>
+    <div class="grid">
+      <div>
+        <h3>Available Players</h3>
+        <ul id="players"></ul>
+      </div>
+      <div>
+        <h3>Your Roster</h3>
+        <ul id="roster"></ul>
+      </div>
+    </div>
+    <button onclick="finishDraft()">Finish Draft</button>
+  </section>
+
+  <section id="scoring" class="hidden">
+    <h2>Playoff Scoring</h2>
+    <button onclick="simulateRound()">Simulate Next Round</button>
+    <ul id="standings"></ul>
+  </section>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

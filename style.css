@@ -1,0 +1,9 @@
+
+body { font-family: Arial, sans-serif; background:#0b132b; color:#fff; }
+#app { max-width: 1000px; margin:auto; padding:20px; }
+h1, h2, h3 { color:#5bc0be; }
+input, button { padding:10px; margin:6px 0; }
+button { background:#5bc0be; border:none; cursor:pointer; }
+.hidden { display:none; }
+.grid { display:grid; grid-template-columns: 1fr 1fr; gap:20px; }
+li { margin:6px 0; cursor:pointer; }
